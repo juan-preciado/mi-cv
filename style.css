@@ -1,0 +1,177 @@
+body { 
+    font-family: Arial, sans-serif; margin: 0; padding: 0; color: #222; background: #fff;
+}
+
+header { 
+    padding: 16px; background: #c1d8f3; 
+    display: flex;
+    padding: 10px;
+}
+
+.header-entero {
+  display: flex;
+  background-color: #c7dcf2;
+  font-family: Arial, sans-serif;
+  align-items: center;
+  width: 100%;
+  height: 60px; /* puedes ajustar la altura */
+}
+
+/* nombre a la izquierda */
+.nombre-grande {
+  font-weight: bold;
+  margin-left: 20px; /* pequeño margen a la izquierda */
+}
+
+/* lista de datos al extremo derecho */
+.datos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+
+  position: absolute; /* 🔹 esto lo fuerza al borde derecho */
+  right: 20px;        /* ajusta cuánto del borde quieres (0 = pegado del todo) */
+  top: 10px;          /* ajusta si quieres centrar verticalmente */
+}
+
+.datos li {
+  line-height: 1.4;
+}
+
+.primer-parrafo{
+    margin-top: 50px;
+    margin: 65px;
+}
+
+.primer-parrafo p{
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.segundo-parrafo{
+    margin-top: 50px;
+    margin: 65px;
+}
+
+.segundo-parrafo p{
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.tercer-parrafo{
+    margin-top: 50px;
+    margin: 65px;
+}
+
+.tercer-parrafo p{
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.cuarto-parrafo{
+    margin-top: 50px;
+    margin: 65px;
+}
+
+.cuarto-parrafo p{
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+h2 { 
+    margin: 16px 0 8px; font-size: 1.1rem; 
+}
+        
+main { 
+    max-width: 960px; margin: 0 auto; padding: 16px; 
+}
+        
+section.exercise { 
+    border: 1px solid #ddd; border-radius: 8px; padding: 12px; margin: 12px 0; background: #fff; 
+}
+
+.note { 
+    background: #f7f7f7; border-left: 4px solid #4aa3ff; padding: 8px 10px; border-radius: 6px; 
+}
+
+details { 
+    margin: 8px 0; 
+}
+        
+summary { 
+    cursor: pointer; font-weight: bold; 
+}
+
+        
+/* Tablas */
+        
+.table-wrap { 
+    overflow-x: auto; 
+}
+        
+.tbl { 
+    width: 100%; border-collapse: collapse; 
+}
+        
+.tbl caption { 
+    text-align: left; font-weight: bold; margin-bottom: 6px; 
+}
+
+.tbl th, .tbl td {
+     border: 1px solid #ccc; padding: 6px 8px; vertical-align: top;
+     }
+      
+.tbl thead th { 
+    background: #f0f0f0; 
+}
+        
+.tbl tfoot td { 
+    background: #fafafa; font-weight: bold; 
+}
+        
+.tbl tbody tr:nth-child(odd) { 
+    background: #fcfcfc; 
+}
+    
+.num { 
+    text-align: right; 
+}
+
+.center { 
+    text-align: center; 
+}
+
+/* Imágenes dentro de celdas */
+        
+.logo { 
+    width: 32px; height: 32px; object-fit: contain; border: 1px solid #ccc; 
+}
+
+/* Botones y ayudas visuales mínimas */
+        
+.btn { 
+    border: 1px solid #ccc; background: #fff; border-radius: 16px; padding: 4px 8px; font-weight: 600; 
+}
+        
+.btn:hover { 
+    background: #f6f6f6; 
+}
+        
+.toolbar { 
+    display: flex; gap: 8px; align-items: center; margin: 8px 0 0; 
+}
+        
+.pill {
+     display: inline-block; padding: 2px 8px; border: 1px solid #ddd; border-radius: 12px; background: #fff; color: #666; font-size: .8rem; 
+    }
+
+/* Bloques de código */
+        
+pre { 
+    background: #111; color: #eee; padding: 8px; border-radius: 6px; overflow: auto; 
+}
+        
+code { 
+    font-family: Consolas, monospace; 
+}
